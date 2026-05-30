@@ -1,0 +1,392 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+@source '../../../../app/Filament/**/*';
+@source '../../../../resources/views/filament/**/*';
+
+:root {
+    --font-family: 'Poppins', ui-sans-serif, system-ui;
+}
+
+.fi-body {
+    @apply text-[15px] leading-6 text-slate-700;
+}
+
+.fi-main {
+    @apply bg-slate-50;
+    background-image:
+        radial-gradient(circle at top right, rgba(13, 148, 136, 0.08), transparent 28%),
+        radial-gradient(circle at left center, rgba(59, 130, 246, 0.08), transparent 22%);
+}
+
+.fi-header-heading {
+    @apply text-2xl font-semibold tracking-tight text-slate-900;
+}
+
+.fi-header-subheading {
+    @apply text-sm text-slate-500;
+}
+
+.fi-section-header-heading {
+    @apply text-base font-semibold text-slate-900;
+}
+
+.fi-section-header-description {
+    @apply text-sm text-slate-500;
+}
+
+.fi-ta-text-item {
+    @apply text-slate-700;
+}
+
+.fi-section,
+.fi-ta-ctn,
+.fi-wi-stats-overview-stat,
+.fi-in-entry-wrp,
+.fi-fo-file-upload,
+.fi-modal-window {
+    @apply rounded-2xl border border-white/60 shadow-sm;
+    box-shadow: 0 18px 40px rgba(15, 23, 42, 0.06);
+}
+
+.fi-section,
+.fi-ta-ctn,
+.fi-wi-stats-overview-stat,
+.fi-modal-window {
+    @apply bg-white/90 backdrop-blur-sm;
+}
+
+.fi-section {
+    @apply overflow-hidden;
+}
+
+.fi-ta-header,
+.fi-ta-header-toolbar,
+.fi-ta-content-ctn,
+.fi-pagination {
+    @apply px-4 md:px-5;
+}
+
+.fi-ta-header {
+    @apply pt-4;
+}
+
+.fi-ta-header-toolbar,
+.fi-pagination {
+    @apply pb-4;
+}
+
+.fi-ta-row {
+    @apply transition-colors duration-200;
+}
+
+.fi-ta-row:hover {
+    @apply bg-slate-50/80;
+}
+
+.fi-ta-cell,
+.fi-ta-header-cell {
+    @apply align-top;
+}
+
+.fi-ta-cell-label {
+    @apply text-[11px] font-semibold uppercase tracking-[0.14em] text-slate-400;
+}
+
+.fi-input-wrp,
+.fi-select-input,
+.fi-fo-text-input,
+.fi-fo-textarea,
+.fi-fo-select,
+.fi-fo-date-time-picker {
+    @apply rounded-xl;
+}
+
+.fi-btn {
+    @apply rounded-xl;
+}
+
+.fi-topbar {
+    @apply backdrop-blur border-b text-slate-100;
+    background: linear-gradient(120deg, #0f172a 0%, #1f2a44 45%, #0b3b4a 100%);
+    border-color: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 18px 48px rgba(15, 23, 42, 0.2);
+}
+
+.fi-topbar::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 18% 20%, rgba(247, 153, 60, 0.25), transparent 40%),
+        radial-gradient(circle at 78% 0%, rgba(16, 185, 129, 0.22), transparent 45%);
+    pointer-events: none;
+}
+
+.fi-topbar-item-btn {
+    @apply hover:bg-white/10 focus-visible:bg-white/10;
+}
+
+.fi-topbar-item-label {
+    @apply text-white;
+}
+
+.fi-topbar-item .fi-icon,
+.fi-topbar-item-btn .fi-icon {
+    @apply text-white;
+}
+
+.fi-topbar-item.fi-active .fi-topbar-item-btn {
+    @apply bg-white/15;
+}
+
+.fi-topbar-item.fi-active .fi-topbar-item-label {
+    @apply text-white;
+}
+
+.fi-topbar-item.fi-active .fi-icon {
+    @apply text-white;
+}
+
+.fi-sidebar {
+    @apply text-slate-100;
+    background: linear-gradient(160deg, #0f172a 0%, #12243a 45%, #0b2f3a 100%);
+    box-shadow: 0 18px 48px rgba(15, 23, 42, 0.2);
+}
+
+.fi-sidebar::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 10% 10%, rgba(245, 158, 11, 0.18), transparent 38%),
+        radial-gradient(circle at 85% 15%, rgba(34, 197, 94, 0.18), transparent 40%),
+        radial-gradient(circle at 30% 80%, rgba(56, 189, 248, 0.12), transparent 45%);
+    pointer-events: none;
+}
+
+.fi-sidebar-header {
+    @apply bg-transparent;
+}
+
+.fi-sidebar-item-label {
+    @apply text-slate-100;
+}
+
+.fi-sidebar-item-btn {
+    @apply hover:bg-white/10 focus-visible:bg-white/10;
+}
+
+.fi-sidebar-item.fi-active > .fi-sidebar-item-btn {
+    @apply bg-white/15;
+}
+
+.fi-sidebar-item.fi-active > .fi-sidebar-item-btn > .fi-sidebar-item-label {
+    @apply text-emerald-200;
+}
+
+.fi-sidebar-item.fi-active > .fi-sidebar-item-btn > .fi-icon {
+    @apply text-emerald-200;
+}
+
+.fi-sidebar-group-label {
+    @apply text-slate-300;
+}
+
+.fi-topbar .fi-logo,
+.fi-sidebar .fi-logo {
+    background: linear-gradient(135deg, #f9d976 0%, #f39f86 45%, #60a5fa 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.fi-topbar .fi-logo {
+    @apply text-2xl;
+}
+
+.fi-sidebar .fi-logo {
+    @apply text-xl;
+}
+
+.hotel-login-screen .fi-simple-layout {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+    background:
+        linear-gradient(180deg, rgba(10, 18, 30, 0.22), rgba(8, 14, 24, 0.4)),
+        url('/images/login-background-whatsapp.jpeg') center center / cover no-repeat;
+}
+
+.hotel-login-screen .fi-simple-layout::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 70% 22%, rgba(255, 255, 255, 0.18), transparent 26%),
+        linear-gradient(180deg, rgba(9, 17, 31, 0.16), rgba(8, 14, 24, 0.42));
+    pointer-events: none;
+}
+
+.hotel-login-screen .fi-simple-main-ctn {
+    position: relative;
+    z-index: 1;
+    @apply flex min-h-screen items-center justify-center px-4 py-8;
+}
+
+.hotel-login-screen .fi-simple-main {
+    @apply ml-0 max-w-none bg-transparent px-0 py-0 shadow-none ring-0;
+    box-shadow: none;
+}
+
+.hotel-login-screen .fi-simple-page {
+    @apply rounded-none border-0 bg-transparent p-0 shadow-none backdrop-blur-none;
+    box-shadow: none;
+}
+
+.hotel-login-screen .fi-simple-page-content {
+    @apply mx-auto flex w-full max-w-[22rem] flex-col items-center rounded-[30px] border border-white/18 bg-slate-950/18 px-6 py-7;
+    box-shadow:
+        0 30px 80px rgba(7, 16, 28, 0.34),
+        0 10px 35px rgba(7, 16, 28, 0.18);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+}
+
+.hotel-login-screen .fi-simple-header {
+    @apply mb-7 flex items-center justify-center;
+}
+
+.hotel-login-screen .fi-logo {
+    height: 4.9rem !important;
+    width: auto;
+    max-width: 12rem;
+    margin-inline: auto;
+    filter: drop-shadow(0 12px 24px rgba(15, 23, 42, 0.22));
+}
+
+.hotel-login-screen .fi-fo-field-wrp-error-message {
+    @apply text-center text-[11px] text-rose-100;
+}
+
+.hotel-login-screen .fi-fo-field {
+    @apply w-full;
+}
+
+.hotel-login-screen .fi-input-wrp,
+.hotel-login-screen .fi-fo-text-input {
+    @apply rounded-full border border-white/14 bg-slate-950/34 text-white shadow-none backdrop-blur-md;
+}
+
+.hotel-login-screen .fi-input-wrp {
+    min-height: 2.95rem;
+}
+
+.hotel-login-screen .fi-input-wrp:focus-within {
+    border-color: rgba(255, 255, 255, 0.24);
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14);
+}
+
+.hotel-login-screen .fi-input-wrp .fi-icon {
+    @apply text-white/45;
+}
+
+.hotel-login-screen .fi-fo-text-input {
+    @apply text-sm placeholder:text-white/52;
+}
+
+.hotel-login-screen .fi-fo-field-content {
+    @apply gap-2.5;
+}
+
+.hotel-login-screen .fi-ac {
+    @apply mt-3 w-full;
+}
+
+.hotel-login-screen .fi-btn {
+    @apply min-h-11 w-full rounded-full border-0 text-sm font-semibold text-white shadow-none;
+    background: linear-gradient(90deg, #ff5b88 0%, #ef3f6e 100%);
+    box-shadow: 0 16px 32px rgba(239, 63, 110, 0.28);
+    transition: transform 180ms ease, filter 180ms ease, box-shadow 180ms ease;
+}
+
+.hotel-login-screen .fi-btn:hover,
+.hotel-login-screen .fi-btn:focus-visible {
+    transform: translateY(-1px);
+    filter: brightness(1.05);
+    box-shadow: 0 18px 36px rgba(239, 63, 110, 0.3);
+}
+
+@media (max-width: 768px) {
+    .fi-topbar {
+        @apply px-3;
+    }
+
+    .fi-topbar-end {
+        @apply gap-x-2;
+    }
+
+    .fi-sidebar {
+        @apply w-[18rem];
+    }
+
+    .fi-sidebar-nav {
+        @apply px-4 py-6;
+    }
+
+    .fi-main {
+        @apply px-1;
+    }
+
+    .fi-section {
+        @apply p-4;
+    }
+
+    .fi-header-heading {
+        @apply text-lg;
+    }
+
+    .fi-header-subheading {
+        @apply text-sm;
+    }
+
+    .fi-ta-header,
+    .fi-ta-header-toolbar,
+    .fi-ta-content-ctn,
+    .fi-pagination {
+        @apply px-3;
+    }
+
+    .fi-ta-table-stacked-on-mobile .fi-ta-cell {
+        @apply px-3 py-2;
+    }
+
+    .fi-ta-table-stacked-on-mobile .fi-ta-cell-content {
+        @apply text-sm text-slate-700;
+    }
+
+    .fi-simple-main-ctn {
+        @apply px-3 py-4;
+    }
+
+    .fi-simple-main {
+        @apply max-w-full;
+    }
+
+    .hotel-login-screen .fi-simple-main-ctn {
+        @apply px-5 py-10;
+    }
+
+    .hotel-login-screen .fi-simple-page-content {
+        @apply max-w-[19rem] rounded-[26px] px-5 py-6;
+    }
+
+    .hotel-login-screen .fi-simple-header {
+        @apply mb-6;
+    }
+
+    .hotel-login-screen .fi-logo {
+        height: 4rem !important;
+        max-width: 10rem;
+    }
+}
